@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GoalSaver - Savings Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>GoalSaver</h1>
+        <p>Plan your savings. Reach your goals.</p>
+    </header>
+
+    <main>
+        <section>
+
+            <h2>Savings Calculator</h2>
+
+            <label for="goal">How much do you want to save?</label>
+            <input type="number" id="goal" placeholder="Enter your goal (€)" min="0">
+
+            <label for="income">How much do you earn monthly (net)?</label>
+            <input type="number" id="income" placeholder="Enter your income (€)" min="0">
+
+            <label for="savings">How much do you save monthly?</label>
+            <input type="number" id="savings" placeholder="Enter your savings (€)" min="0">
+
+            <label for="current">How much have you already saved?</label>
+            <input type="number" id="current" placeholder="Enter current savings (€)" min="0">
+
+            <button id="calculate">Calculate</button>
+
+            <div id="result"></div>
+
+            <div id="progress-container">
+
+                <p id="progress-text">Savings progress: 0%</p>
+
+                <div id="progress-bar-background">
+                    <div id="progress-bar"></div>
+                </div>
+
+                <p id="remaining">Enter your savings goal to begin.</p>
+
+            </div>
+
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
